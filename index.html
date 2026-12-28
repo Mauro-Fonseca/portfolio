@@ -1,158 +1,117 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfólio de Mauro Júnior, desenvolvedor full stack com mais de cinco anos de experiência e criador do ConectaFree.">
+    <meta name="description" content="Mauro Júnior, desenvolvedor Full Stack Sênior desde 2019. Node.js, React, Angular, TypeScript, APIs e integrações.">
     <meta name="theme-color" content="#0b1220">
-    <title>Mauro Júnior — Desenvolvedor de produtos digitais</title>
+    <meta property="og:title" content="Mauro Júnior | Desenvolvedor Full Stack Sênior">
+    <meta property="og:description" content="Mauro Júnior, desenvolvedor Full Stack Sênior desde 2019. Node.js, React, Angular, TypeScript, APIs e integrações.">
+    <meta property="og:type" content="website">
+    <link rel="alternate" hreflang="en" href="index-en.html">
+    <title>Mauro Júnior | Desenvolvedor Full Stack Sênior</title>
     <link rel="stylesheet" href="./styles/style.css">
+    <script defer src="./scripts/main.js"></script>
 </head>
-
 <body>
-    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-
-    <header class="cabecalho">
-        <a class="marca" href="index.html" aria-label="Página inicial de Mauro Júnior">
-            <span class="marca__simbolo">MJ</span>
-            <span>Mauro Júnior</span>
-        </a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
-            <span></span><span></span>
-            <span class="sr-only">Abrir menu</span>
-        </button>
-        <nav class="cabecalho__menu" id="menu-principal" aria-label="Navegação principal">
-            <a href="#inicio">Início</a>
-            <a href="#conectafree">ConectaFree</a>
-            <a href="#sobre">Sobre</a>
-            <a class="menu__contato" href="https://wa.me/5531995320585?text=Ol%C3%A1%2C%20Mauro!%20Vim%20pelo%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." target="_blank" rel="noreferrer">Vamos conversar</a>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="cabecalho">
+    <a class="marca" href="index.html" aria-label="Página inicial de Mauro Júnior"><span class="marca__simbolo">MJ</span><span>Mauro Júnior</span></a>
+    <nav class="cabecalho__menu" id="menu-principal" aria-label="Navegação principal">
+        <a href="index.html#inicio">Início</a>
+        <a href="index.html#projetos">Projetos</a>
+        <a href="about.html#trajetoria">Experiência</a>
+        <a href="about.html">Sobre</a>
+        <a class="menu__contato" href="index.html#contato">Contato</a>
+    </nav>
+    <div class="cabecalho__acoes">
+        <nav class="idiomas" aria-label="Idioma do site">
+            <a href="index.html" lang="pt-BR" hreflang="pt-BR" aria-current="true">PT</a>
+            <a href="index-en.html" lang="en" hreflang="en">EN</a>
         </nav>
-    </header>
-
-    <main id="conteudo">
-        <section class="hero" id="inicio">
-            <div class="hero__conteudo">
-                <p class="eyebrow"><span></span> Desenvolvedor full stack</p>
-                <h1>Transformo problemas reais em <em>produtos digitais simples.</em></h1>
-                <p class="hero__texto">Sou Mauro Júnior, desenvolvedor full stack com mais de cinco anos de experiência em aplicações web escaláveis. Uno React, Angular, Node.js e TypeScript para transformar necessidades complexas em produtos claros e confiáveis.</p>
-                <div class="hero__acoes">
-                    <a class="botao botao--primario" href="#conectafree">Conheça meu trabalho <span aria-hidden="true">↘</span></a>
-                    <a class="botao botao--texto" href="about.html">Mais sobre mim <span aria-hidden="true">→</span></a>
-                </div>
-                <ul class="hero__stack" aria-label="Tecnologias principais">
-                    <li>React</li>
-                    <li>Angular</li>
-                    <li>TypeScript</li>
-                    <li>Node.js</li>
-                    <li>React Native</li>
-                </ul>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu" data-open-label="Abrir menu" data-close-label="Fechar menu"><span></span><span></span></button>
+    </div>
+</header>
+<main id="conteudo"><section class="hero" id="inicio">
+        <div class="hero__conteudo">
+            <p class="eyebrow"><span aria-hidden="true"></span>Desenvolvedor Full Stack Sênior</p>
+            <h1>Transformo problemas reais em <em>produtos digitais simples.</em></h1>
+            <p class="hero__texto">Sou Mauro Júnior, desenvolvedor de software desde 2019 e fundador da MJS Consultoria. Desenvolvo aplicações web, APIs e integrações com Node.js, React, Angular e TypeScript, com foco em confiabilidade e manutenção.</p>
+            <div class="hero__acoes">
+                <a class="botao botao--primario" href="#projetos">Conheça meu trabalho <span aria-hidden="true">↘</span></a>
+                <a class="botao botao--texto" href="./assets/cv/Curriculo_Mauro_Junior_PT.pdf" download>Baixar currículo <span aria-hidden="true">↓</span></a>
             </div>
-
-            <div class="hero__visual" aria-label="Retrato de Mauro Júnior">
-                <div class="hero__orb"></div>
-                <img src="./assets/imagem.jpg" alt="Mauro Júnior sentado em uma praça" width="467" height="539">
-                <div class="status-card">
-                    <span class="status-card__dot"></span>
-                    <span><strong>Construindo agora</strong>ConectaFree</span>
-                </div>
-            </div>
-        </section>
-
-        <section class="produto" id="conectafree">
-            <div class="section-heading">
-                <p class="eyebrow"><span></span> Produto em desenvolvimento</p>
-                <h2>ConectaFree</h2>
-                <p>Uma experiência mobile que aproxima quem precisa de um serviço de profissionais disponíveis na região.</p>
-            </div>
-
-            <div class="produto__grid">
-                <article class="case-card">
-                    <div class="case-card__topo">
-                        <div class="app-brand"><span>CF</span><strong>ConectaFree</strong></div>
-                        <span class="tag">Mobile app</span>
-                    </div>
-                    <h3>Serviços locais, conexões mais simples.</h3>
-                    <p>O projeto reúne descoberta de profissionais, propostas, negociação, acompanhamento do serviço, chat e avaliações em uma jornada integrada.</p>
-                    <div class="case-card__detalhes">
-                        <div><span>Papel</span><strong>Produto &amp; desenvolvimento</strong></div>
-                        <div><span>Plataforma</span><strong>iOS &amp; Android</strong></div>
-                        <div><span>Status</span><strong>Em desenvolvimento</strong></div>
-                    </div>
-                </article>
-
-                <div class="phone-stage" aria-label="Prévia conceitual da interface do ConectaFree">
-                    <div class="phone">
-                        <div class="phone__notch"></div>
-                        <div class="phone__screen">
-                            <div class="phone__header"><span>Olá, Mauro</span><span class="avatar-mini">MJ</span></div>
-                            <p>Qual serviço você precisa?</p>
-                            <div class="search">⌕&nbsp;&nbsp; Buscar serviços</div>
-                            <div class="phone__label"><strong>Categorias</strong><span>Ver todas</span></div>
-                            <div class="categories">
-                                <span>⌂<small>Reparos</small></span>
-                                <span>✦<small>Limpeza</small></span>
-                                <span>◫<small>Elétrica</small></span>
-                            </div>
-                            <div class="phone__label"><strong>Profissionais perto</strong><span>2,4 km</span></div>
-                            <div class="pro-card"><span class="pro-avatar">RA</span><span><strong>Rafael Alves</strong><small>Manutenção residencial</small><b>★ 4,9</b></span></div>
-                            <div class="pro-card"><span class="pro-avatar pro-avatar--alt">CS</span><span><strong>Carla Souza</strong><small>Limpeza profissional</small><b>★ 4,8</b></span></div>
-                        </div>
-                    </div>
-                    <span class="floating-note floating-note--one">Perfis avaliados <b>✓</b></span>
-                    <span class="floating-note floating-note--two">Chat direto <b>•••</b></span>
-                </div>
-            </div>
-
-            <div class="produto__pilares">
-                <article><span>01</span><h3>Dois perfis, uma conta</h3><p>O usuário alterna entre contratar e oferecer serviços sem perder seus dados.</p></article>
-                <article><span>02</span><h3>Jornada completa</h3><p>Solicitação, contraproposta, pagamento e acompanhamento reunidos no app.</p></article>
-                <article><span>03</span><h3>Confiança local</h3><p>Portfólio, avaliações e conversa direta ajudam a contratar com mais contexto.</p></article>
-            </div>
-        </section>
-
-        <section class="sobre-resumo" id="sobre">
-            <div>
-                <p class="eyebrow"><span></span> Sobre mim</p>
-                <h2>Engenharia com olhar para o produto.</h2>
-            </div>
-            <div class="sobre-resumo__texto">
-                <p>Há mais de cinco anos desenvolvo aplicações para ambientes industriais, trabalhando do front-end ao back-end e colaborando com equipes multidisciplinares. Minha formação em engenharia reforça uma abordagem analítica, prática e orientada a resultados.</p>
-                <a class="botao botao--texto" href="about.html">Conheça minha trajetória <span aria-hidden="true">→</span></a>
-            </div>
-        </section>
-
-        <section class="contato" id="contato">
-            <p class="eyebrow"><span></span> Tem uma ideia?</p>
+            <ul class="hero__stack" aria-label="Tecnologias"><li>Node.js</li><li>React web</li><li>Angular</li><li>TypeScript</li><li>React Native</li><li>MongoDB</li><li>Kafka</li></ul>
+        </div>
+        <div class="hero__visual">
+            <div class="hero__orb"></div>
+            <img src="./assets/imagem.jpg" alt="Mauro Júnior sentado em uma praça" width="467" height="539">
+            <div class="status-card"><span class="status-card__dot"></span><span><strong>Em evolução</strong>MJS Consultoria · Desenvolvimento de software</span></div>
+        </div>
+    </section><section class="produto" id="projetos">
+        <div class="section-heading" id="conectafree">
+            <p class="eyebrow"><span aria-hidden="true"></span>Projeto selecionado · publicado</p>
+            <h2>ConectaFree</h2>
+            <p>Marketplace mobile que conecta pessoas a profissionais de serviços locais.</p>
+        </div>
+        <div class="produto__grid">
+            <article class="case-card">
+                <div class="case-card__topo"><div class="app-brand"><span>CF</span><strong>ConectaFree</strong></div><span class="tag">Mobile app</span></div>
+                <h3>Serviços locais, conexões mais simples.</h3>
+                <p>Atuei na definição da arquitetura e no desenvolvimento do aplicativo e da API REST. A solução reúne busca de profissionais, propostas, negociação, chat e avaliações. O app está publicado para Android e iOS.</p>
+                <div class="case-card__detalhes"><div><span>Papel</span><strong>Arquitetura e desenvolvimento</strong></div><div><span>Plataforma</span><strong>iOS &amp; Android</strong></div><div><span>Status</span><strong>Publicado · em evolução</strong></div><div><span>Stack</span><strong>React Native · Node.js · REST</strong></div></div>
+            </article>
+            <div class="phone-stage" role="img" aria-label="Ilustração conceitual, não uma captura do aplicativo">
+            <div class="phone" aria-hidden="true"><div class="phone__notch"></div><div class="phone__screen">
+                <div class="phone__header"><span>Olá, Mauro</span><span class="avatar-mini">MJ</span></div>
+                <p>Qual serviço você precisa?</p>
+                <div class="search">⌕&nbsp;&nbsp; Buscar serviços</div>
+                <div class="phone__label"><strong>Categorias</strong><span>Ver todas</span></div>
+                <div class="categories"><span>⌂<small>Reparos</small></span><span>✦<small>Limpeza</small></span><span>◫<small>Elétrica</small></span></div>
+                <div class="phone__label"><strong>Profissionais perto</strong><span>2,4 km</span></div>
+                <div class="pro-card"><span class="pro-avatar">RA</span><span><strong>Rafael Alves</strong><small>Manutenção residencial</small><b>★ 4,9</b></span></div>
+                <div class="pro-card"><span class="pro-avatar pro-avatar--alt">CS</span><span><strong>Carla Souza</strong><small>Limpeza profissional</small><b>★ 4,8</b></span></div>
+            </div></div>
+            <span class="floating-note floating-note--one">Perfis avaliados <b>✓</b></span>
+            <span class="floating-note floating-note--two">Chat direto <b>•••</b></span>
+            <span class="mockup-label">Ilustração conceitual · dados fictícios</span>
+        </div>
+        </div>
+        <div class="produto__pilares">
+            <article><span>01</span><h3>Dois perfis, uma conta</h3><p>O usuário alterna entre contratar e oferecer serviços.</p></article>
+            <article><span>02</span><h3>App e API independentes</h3><p>A arquitetura permite evoluir o backend separadamente do aplicativo.</p></article>
+            <article><span>03</span><h3>Confiança local</h3><p>Perfis, avaliações e conversa direta ajudam a conectar clientes e profissionais.</p></article>
+        </div>
+    </section><section class="projetos-extras" aria-labelledby="outros-projetos">
+        <div class="projetos-extras__intro"><p class="eyebrow"><span aria-hidden="true"></span>Outros projetos</p><h2 id="outros-projetos">Desafios diferentes. O mesmo cuidado técnico.</h2><p>Experiências selecionadas em aplicações web, dados e IA.</p></div>
+        <div class="portfolio-cards">
+        <article class="portfolio-card"><div class="portfolio-card__visual visual-web" aria-hidden="true"><span>Web · 2020–2023</span><div class="visual-lines"><i></i><i></i><i></i></div></div><div class="portfolio-card__body"><p class="eyebrow"><span></span>Web · 2020–2023</p><h3>Smartengo Inventory</h3><p>Sistema web de gestão de estoques de tubos para clientes da Vallourec.</p><p class="portfolio-card__role"><strong>Minha atuação:</strong> Front-end pela PSV: AngularJS e, a partir de novembro de 2021, reescrita em React com Hooks. Colaboração semanal em inglês com Product Owners franceses.</p><ul class="hero__stack" aria-label="Tecnologias"><li>AngularJS</li><li>React</li><li>Hooks</li><li>Scrum</li></ul></div></article>
+        <article class="portfolio-card"><div class="portfolio-card__visual visual-ai" aria-hidden="true"><span>IA aplicada · piloto local</span><div class="visual-lines"><i></i><i></i><i></i></div></div><div class="portfolio-card__body"><p class="eyebrow"><span></span>IA aplicada · piloto local</p><h3>Radar de indicadores industriais</h3><p>Prova de conceito para apoiar a investigação de indicadores operacionais, comparando séries históricas e organizando evidências.</p><p class="portfolio-card__role"><strong>Minha atuação:</strong> Cálculos em Python e interpretação assistida por Qwen3 via Ollama local. Hipóteses e verificações para revisão humana; não implantado em produção.</p><ul class="hero__stack" aria-label="Tecnologias"><li>Python</li><li>Ollama</li><li>Qwen3</li><li>Análise de dados</li></ul></div></article>
+        </div>
+        <p class="confidencialidade">Representações ilustrativas. Não são exibidos dados, telas internas ou código proprietário de clientes.</p>
+    </section><section class="sobre-resumo" id="sobre">
+        <div><p class="eyebrow"><span aria-hidden="true"></span>Sobre mim</p><h2>Engenharia com olhar para o produto.</h2></div>
+        <div class="sobre-resumo__texto"><p>Desde 2019 desenvolvo e sustento aplicações para ambientes industriais, trabalhando com interfaces, APIs, integração de sistemas e dados. Desde janeiro de 2026 atuo pela MJS Consultoria, prestando serviços à PSV Sistemas.</p>
+        <p>Valorizo testes, revisão de código e decisões que facilitem a evolução do software. Tenho experiência de colaboração em inglês com equipes internacionais.</p>
+        <a class="botao botao--texto" href="about.html">Conheça minha trajetória <span aria-hidden="true">→</span></a></div>
+    </section><section class="contato" id="contato">
+            <p class="eyebrow"><span aria-hidden="true"></span>Vamos conversar?</p>
             <h2>Vamos construir algo que faça sentido.</h2>
-            <a class="botao botao--claro" href="https://wa.me/5531995320585?text=Ol%C3%A1%2C%20Mauro!%20Vim%20pelo%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." target="_blank" rel="noreferrer">Iniciar conversa no WhatsApp <span aria-hidden="true">↗</span></a>
-        </section>
-    </main>
-
-    <footer class="rodape">
+            <p class="contato__texto">Para oportunidades profissionais, colaboração e conversas sobre tecnologia.</p>
+            <div class="contato__acoes">
+                <a class="botao botao--claro" href="mailto:maurofonsecasilvajunior@gmail.com">Enviar e-mail <span aria-hidden="true">↗</span></a>
+                <a class="botao botao--contorno" href="https://www.linkedin.com/in/engmaurojunior/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                <a class="botao botao--contorno" href="https://wa.me/5531995320585?text=Ol%C3%A1%2C%20Mauro%21%20Vim%20pelo%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">↗</span></a>
+            </div>
+        </section></main>
+<footer class="rodape">
         <div><span class="marca__simbolo">MJ</span><p>Produtos digitais com intenção.</p></div>
         <div class="rodape__links">
-            <a href="https://github.com/Mauro-Fonseca" target="_blank" rel="noreferrer">GitHub ↗</a>
-            <a href="https://www.linkedin.com/in/engmaurojunior/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-            <a href="https://www.instagram.com/mauro_junior25/" target="_blank" rel="noreferrer">Instagram ↗</a>
+            <a href="https://github.com/Mauro-Fonseca" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/engmaurojunior/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://www.instagram.com/mauro_junior25/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
         </div>
-        <p>© <span id="ano"></span> Mauro Júnior</p>
+        <p>© <span id="ano">2026</span> Mauro Júnior</p>
     </footer>
-
-    <script>
-        const toggle = document.querySelector('.menu-toggle');
-        const menu = document.querySelector('.cabecalho__menu');
-        toggle.addEventListener('click', () => {
-            const aberto = toggle.getAttribute('aria-expanded') === 'true';
-            toggle.setAttribute('aria-expanded', String(!aberto));
-            menu.classList.toggle('is-open');
-        });
-        menu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-            menu.classList.remove('is-open');
-            toggle.setAttribute('aria-expanded', 'false');
-        }));
-        document.querySelector('#ano').textContent = new Date().getFullYear();
-    </script>
 </body>
-
 </html>

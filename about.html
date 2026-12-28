@@ -1,94 +1,81 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Conheça a trajetória de Mauro Júnior, engenheiro e desenvolvedor full stack com mais de cinco anos de experiência.">
+    <meta name="description" content="Mauro Júnior, desenvolvedor Full Stack Sênior desde 2019. Node.js, React, Angular, TypeScript, APIs e integrações.">
     <meta name="theme-color" content="#0b1220">
-    <title>Sobre — Mauro Júnior</title>
+    <meta property="og:title" content="Sobre | Mauro Júnior">
+    <meta property="og:description" content="Mauro Júnior, desenvolvedor Full Stack Sênior desde 2019. Node.js, React, Angular, TypeScript, APIs e integrações.">
+    <meta property="og:type" content="website">
+    <link rel="alternate" hreflang="en" href="about-en.html">
+    <title>Sobre | Mauro Júnior</title>
     <link rel="stylesheet" href="./styles/style.css">
+    <script defer src="./scripts/main.js"></script>
 </head>
-
 <body>
-    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-    <header class="cabecalho">
-        <a class="marca" href="index.html" aria-label="Página inicial de Mauro Júnior"><span class="marca__simbolo">MJ</span><span>Mauro Júnior</span></a>
-        <nav class="cabecalho__menu cabecalho__menu--simples" aria-label="Navegação principal">
-            <a href="index.html">Início</a>
-            <a href="index.html#conectafree">ConectaFree</a>
-            <a class="menu__contato" href="https://wa.me/5531995320585?text=Ol%C3%A1%2C%20Mauro!%20Vim%20pelo%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." target="_blank" rel="noreferrer">Vamos conversar</a>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="cabecalho">
+    <a class="marca" href="index.html" aria-label="Página inicial de Mauro Júnior"><span class="marca__simbolo">MJ</span><span>Mauro Júnior</span></a>
+    <nav class="cabecalho__menu" id="menu-principal" aria-label="Navegação principal">
+        <a href="index.html#inicio">Início</a>
+        <a href="index.html#projetos">Projetos</a>
+        <a href="about.html#trajetoria">Experiência</a>
+        <a href="about.html" aria-current="page">Sobre</a>
+        <a class="menu__contato" href="index.html#contato">Contato</a>
+    </nav>
+    <div class="cabecalho__acoes">
+        <nav class="idiomas" aria-label="Idioma do site">
+            <a href="about.html" lang="pt-BR" hreflang="pt-BR" aria-current="true">PT</a>
+            <a href="about-en.html" lang="en" hreflang="en">EN</a>
         </nav>
-    </header>
-
-    <main id="conteudo" class="pagina-sobre">
-        <section class="sobre-hero">
-            <div>
-                <p class="eyebrow"><span></span> Minha trajetória</p>
-                <h1>Curiosidade técnica, visão prática e vontade de construir.</h1>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu" data-open-label="Abrir menu" data-close-label="Fechar menu"><span></span><span></span></button>
+    </div>
+</header>
+<main id="conteudo" class="pagina-sobre">
+        <section class="sobre-hero"><div><p class="eyebrow"><span aria-hidden="true"></span>Minha trajetória</p><h1>Curiosidade técnica, visão prática e vontade de construir.</h1></div><div><p>Sou Mauro Júnior, engenheiro e Desenvolvedor Full Stack Sênior em Ouro Branco, Minas Gerais. Trabalho com desenvolvimento de software desde 2019, da compreensão do problema à entrega e sustentação.</p><a class="botao botao--primario" href="./assets/cv/Curriculo_Mauro_Junior_PT.pdf" download>Baixar currículo <span aria-hidden="true">↓</span></a></div></section>
+        <section class="sobre-corpo"><div class="sobre-foto"><img src="./assets/imagem.jpg" alt="Mauro Júnior em uma praça" width="467" height="539"><span>Brasil · Colaboração remota</span></div>
+        <div class="sobre-copy"><h2>Da engenharia ao desenvolvimento de produtos</h2>
+        <p>Sou formado em Engenharia de Telecomunicações e Bacharelado em Ciência e Tecnologia pela Universidade Federal de São João del-Rei (UFSJ). Minha formação reforça uma abordagem analítica e prática de resolução de problemas.</p>
+        <p>Na PSV Sistemas, atuei em aplicações críticas de ambientes industriais, com Angular e React, serviços Node.js, integrações, MongoDB e SQL. Também colaborei com Product Owners franceses, em reuniões em inglês.</p>
+        <p>Desde janeiro de 2026, atuo como fundador e Desenvolvedor Full Stack Sênior da MJS Consultoria, dando continuidade ao trabalho com a PSV. Desenvolvo testes unitários, participo de revisões de código, oriento desenvolvedores e investigo falhas em aplicações de produção.</p>
+        <p>Em paralelo, desenvolvi um marketplace mobile e venho experimentando IA aplicada à análise de dados, com um piloto local e revisão humana.</p>
+        <div class="sobre-lista"><div><span>Experiência</span><strong>Desenvolvimento de software desde 2019</strong></div><div><span>Tecnologias</span><strong>Node.js, React web, Angular, TypeScript</strong></div><div><span>Idiomas</span><strong>Português nativo · Inglês profissional</strong></div><div><span>Formação</span><strong>Engenharia de Telecomunicações · UFSJ</strong></div></div></div></section>
+        <section class="trajetoria" id="trajetoria" aria-labelledby="titulo-trajetoria"><div class="trajetoria__intro"><p class="eyebrow"><span aria-hidden="true"></span>Experiência</p><h2 id="titulo-trajetoria">Tecnologia aplicada a contextos reais.</h2></div><div class="trajetoria__conteudo">
+        <article class="trajetoria__item"><div><span>Jan/2026 – atual</span><strong>MJS Consultoria</strong></div><div><h3>Fundador e Desenvolvedor Full Stack Sênior</h3><p>Prestação de serviços à PSV. Desenvolvimento e sustentação de interfaces Angular, APIs Node.js/Express, integração de dados com Kafka e MongoDB, testes Jest, code review e acompanhamento de pipelines GitLab existentes.</p></div></article>
+        <article class="trajetoria__item"><div><span>2019 – Dez/2025</span><strong>PSV Sistemas</strong></div><div><h3>Analista Desenvolvedor de Software</h3><p>Desenvolvimento web e integrações de sistemas industriais, processamento e consolidação de dados, diagnóstico de falhas e colaboração com times multidisciplinares.</p></div></article>
+        <article class="trajetoria__item"><div><span>2020–2023</span><strong>Smartengo Inventory · Vallourec</strong></div><div><h3>Projeto front-end via PSV</h3><p>Atuação exclusivamente no front-end: AngularJS e reescrita em React com Hooks a partir de novembro de 2021. Planejamentos, reviews e retrospectivas de sprint; reuniões semanais em inglês com POs franceses.</p></div></article>
+        <article class="trajetoria__item"><div><span>2020–2023</span><strong>Power BI</strong></div><div><h3>Apoio a dashboards</h3><p>Apoio na construção de dashboards e funções lógicas sobre dados já disponibilizados no relatório, sem atuar na consulta de origem.</p></div></article>
+        <article class="trajetoria__item"><div><span>2011–2018</span><strong>UFSJ</strong></div><div><h3>Engenharia de Telecomunicações e Ciência e Tecnologia</h3><p>Graduação em Engenharia de Telecomunicações e Bacharelado em Ciência e Tecnologia.</p></div></article>
+        </div></section>
+        <section class="competencias" aria-labelledby="titulo-competencias"><p class="eyebrow"><span aria-hidden="true"></span>Competências</p><h2 id="titulo-competencias">Da interface aos dados.</h2><div class="competencias__grid">
+        <article><h3>Backend &amp; Integrações</h3><ul class="hero__stack" aria-label="Tecnologias"><li>Node.js</li><li>Express</li><li>TypeScript</li><li>REST APIs</li><li>Kafka</li><li>MongoDB</li><li>SQL</li></ul></article>
+        <article><h3>Frontend &amp; Mobile</h3><ul class="hero__stack" aria-label="Tecnologias"><li>React web</li><li>Hooks</li><li>Angular</li><li>Angular Material</li><li>RxJS</li><li>HTML5</li><li>CSS3</li><li>React Native</li></ul></article>
+        <article><h3>Qualidade e entrega</h3><ul class="hero__stack" aria-label="Tecnologias"><li>Jest</li><li>Git</li><li>GitLab CI/CD</li><li>Scrum</li><li>Code review</li></ul></article>
+        <article><h3>Dados e IA</h3><ul class="hero__stack" aria-label="Tecnologias"><li>Power BI</li><li>Databricks</li><li>PySpark</li><li>Python</li><li>Ollama</li><li>Qwen3</li><li>Codex</li></ul></article></div></section>
+        <section class="principios"><p class="eyebrow"><span aria-hidden="true"></span>Como eu trabalho</p><div class="principios__grid">
+        <article><span>01</span><h3>Contexto antes do código</h3><p>Compreender o problema e o comportamento esperado orienta decisões melhores.</p></article>
+        <article><span>02</span><h3>Clareza e qualidade</h3><p>Separação de responsabilidades, testes e revisão facilitam a manutenção.</p></article>
+        <article><span>03</span><h3>IA com responsabilidade</h3><p>Uso IA para acelerar tarefas, mantendo revisão humana e validação do código.</p></article>
+        </div></section><section class="contato contato--sobre" id="contato">
+            <p class="eyebrow"><span aria-hidden="true"></span>Vamos conversar?</p>
+            <h2>Vamos construir algo que faça sentido.</h2>
+            <p class="contato__texto">Para oportunidades profissionais, colaboração e conversas sobre tecnologia.</p>
+            <div class="contato__acoes">
+                <a class="botao botao--claro" href="mailto:maurofonsecasilvajunior@gmail.com">Enviar e-mail <span aria-hidden="true">↗</span></a>
+                <a class="botao botao--contorno" href="https://www.linkedin.com/in/engmaurojunior/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                <a class="botao botao--contorno" href="https://wa.me/5531995320585?text=Ol%C3%A1%2C%20Mauro%21%20Vim%20pelo%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">↗</span></a>
             </div>
-            <p>Sou Mauro Júnior, engenheiro e desenvolvedor full stack em Ouro Branco, Minas Gerais. Há mais de cinco anos construo aplicações web escaláveis, unindo visão de produto, experiência técnica e uma forma estruturada de resolver problemas.</p>
-        </section>
-
-        <section class="sobre-corpo">
-            <div class="sobre-foto"><img src="./assets/imagem.jpg" alt="Mauro Júnior em uma praça" width="467" height="539"><span>Brasil · Disponível para conexões</span></div>
-            <div class="sobre-copy">
-                <h2>Da engenharia ao desenvolvimento de produtos</h2>
-                <p>Sou formado em Engenharia de Telecomunicações e Ciência e Tecnologia pela UFSJ. Encontrei no software um território onde lógica e criatividade trabalham juntas e transformei essa combinação em minha trajetória profissional.</p>
-                <p>Desde 2019 atuo como Analista Desenvolvedor na PSV Sistemas, desenvolvendo e mantendo aplicações críticas para ambientes industriais. Trabalho com interfaces modernas em React e Angular, back-end em Node.js e TypeScript, versionamento com Git e colaboração em sprints Scrum.</p>
-                <p>Atualmente desenvolvo o <strong>ConectaFree</strong>, aplicativo que conecta clientes a profissionais locais. No projeto, atuo da definição dos fluxos à implementação do app e de sua estrutura de serviços.</p>
-                <p>Também construo dashboards analíticos em Power BI para apoiar decisões estratégicas. Gosto de produtos diretos, interfaces acessíveis e decisões técnicas que continuem fazendo sentido conforme o projeto cresce.</p>
-                <div class="sobre-lista">
-                    <div><span>Experiência</span><strong>+5 anos em desenvolvimento full stack</strong></div>
-                    <div><span>Tecnologias</span><strong>React, Angular, Node.js e TypeScript</strong></div>
-                    <div><span>Formação</span><strong>Engenharia de Telecomunicações · UFSJ</strong></div>
-                    <div><span>Em construção</span><strong>ConectaFree · React Native</strong></div>
-                </div>
-            </div>
-        </section>
-
-        <section class="trajetoria" aria-labelledby="titulo-trajetoria">
-            <div class="trajetoria__intro">
-                <p class="eyebrow"><span></span> Experiência</p>
-                <h2 id="titulo-trajetoria">Tecnologia aplicada a contextos reais.</h2>
-            </div>
-            <div class="trajetoria__conteudo">
-                <article class="trajetoria__item">
-                    <div><span>2019 — atual</span><strong>PSV Sistemas</strong></div>
-                    <div><h3>Analista Desenvolvedor</h3><p>Desenvolvimento full stack de aplicações críticas para ambientes industriais, padronização de fluxos com Git e colaboração com times multidisciplinares em metodologia Scrum.</p></div>
-                </article>
-                <article class="trajetoria__item">
-                    <div><span>Dados &amp; análise</span><strong>Power BI</strong></div>
-                    <div><h3>Decisões apoiadas por dados</h3><p>Criação de dashboards analíticos para áreas estratégicas, aproximando tecnologia, operação e leitura de indicadores.</p></div>
-                </article>
-                <article class="trajetoria__item">
-                    <div><span>2011 — 2018</span><strong>UFSJ</strong></div>
-                    <div><h3>Engenharia de Telecomunicações</h3><p>Formação em engenharia e bacharelado em Ciência e Tecnologia, com base sólida em lógica, redes e comunicação digital.</p></div>
-                </article>
-            </div>
-        </section>
-
-        <section class="principios">
-            <p class="eyebrow"><span></span> Como eu trabalho</p>
-            <div class="principios__grid">
-                <article><span>01</span><h3>Contexto antes do código</h3><p>Entender a pessoa, o problema e o resultado esperado orienta decisões melhores.</p></article>
-                <article><span>02</span><h3>Clareza em cada camada</h3><p>Da interface à estrutura técnica, simplicidade torna o produto mais confiável.</p></article>
-                <article><span>03</span><h3>Evolução contínua</h3><p>Construir, observar, aprender e melhorar: produtos consistentes nascem em ciclos.</p></article>
-            </div>
-        </section>
-
-        <section class="contato contato--sobre">
-            <p class="eyebrow"><span></span> Próximo passo</p>
-            <h2>Quer conversar sobre produto ou tecnologia?</h2>
-            <a class="botao botao--claro" href="https://wa.me/5531995320585?text=Ol%C3%A1%2C%20Mauro!%20Vim%20pelo%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." target="_blank" rel="noreferrer">Entre em contato <span aria-hidden="true">↗</span></a>
         </section>
     </main>
-
-    <footer class="rodape">
+<footer class="rodape">
         <div><span class="marca__simbolo">MJ</span><p>Produtos digitais com intenção.</p></div>
-        <div class="rodape__links"><a href="https://github.com/Mauro-Fonseca" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/engmaurojunior/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
-        <p>© 2026 Mauro Júnior</p>
+        <div class="rodape__links">
+            <a href="https://github.com/Mauro-Fonseca" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/engmaurojunior/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://www.instagram.com/mauro_junior25/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        </div>
+        <p>© <span id="ano">2026</span> Mauro Júnior</p>
     </footer>
 </body>
-
 </html>
